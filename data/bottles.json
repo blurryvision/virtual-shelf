@@ -85,7 +85,7 @@
     "abv": 42.8,
     "volume": 50,
     "description": "A bespoke blend of aged Scottish malts and oak-infused Indian grain spirits. Rich orchard fruit, toasted almonds, caramel, and plum cake balanced by a subtle whisper of peaty spice.",
-    "imagePath": "/images/bottles/royal-ranthambore.webp"
+    "imagePath": "/images/bottles/royal-ranthambore.png"
   },
   {
     "id": "tinto-cashew-feni",
@@ -305,7 +305,7 @@
     "abv": 42.8,
     "volume": 750,
     "description": "Expression 01 of The Bagh Explorations series, copper pot-distilled via the one-shot London Dry method. Juicy litchis and mulberries meet rose, lavender, fresh tulsi, almond, and piney juniper.",
-    "imagePath": "/images/gin.png"
+    "imagePath": "/images/bottles/terai-lychee.png"
   },
   {
     "id": "volcan-blanco",
