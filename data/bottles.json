@@ -264,6 +264,17 @@
     "imagePath": "/images/bottles/cointreau.webp"
   },
   {
+    "id": "desmondji-agave-51",
+    "name": "DesmondJi Agave 51",
+    "brand": "DesmondJi",
+    "type": "Liqueur",
+    "origin": "India",
+    "abv": 40,
+    "volume": 50,
+    "description": "Crafted in India using Agave americana from the Deccan Plateau blended with raw cane spirit. Fresh roasted agave, bright lime zest, herbal notes, and a crisp white-pepper finish.",
+    "imagePath": "/images/bottles/desmondji-agave-51.png"
+  },
+  {
     "id": "el-goonda-strawberry",
     "name": "El Goonda Strawberry",
     "brand": "El Goonda",
@@ -319,15 +330,15 @@
     "imagePath": "/images/bottles/ti-connie-peachy-liqueur.png"
   },
   {
-    "id": "desmondji-agave-51",
-    "name": "DesmondJi Agave 51",
-    "brand": "DesmondJi",
-    "type": "Other",
+    "id": "tinto-cashew-feni",
+    "name": "Tinto Heritage Cashew Feni",
+    "brand": "Tinto",
+    "type": "Liqueur",
     "origin": "India",
-    "abv": 40,
+    "abv": 42.8,
     "volume": 50,
-    "description": "Crafted in India using Agave americana from the Deccan Plateau blended with raw cane spirit. Fresh roasted agave, bright lime zest, herbal notes, and a crisp white-pepper finish.",
-    "imagePath": "/images/bottles/desmondji-agave-51.png"
+    "description": "Traditional artisan Goan spirit distilled from fermented cashew apple juice. Robust tropical fruit aroma gives way to a surprisingly creamy palate of toasted cashews, gentle spice, and rustic earthiness.",
+    "imagePath": "/images/bottles/tinto-cashew-feni.png"
   },
   {
     "id": "mr-jerry-old-fashioned",
@@ -339,16 +350,5 @@
     "volume": 50,
     "description": "Ready-to-serve crafted cocktail built on smoky blended Scotch whisky instead of bourbon. Rich whisky depth balanced with natural honey, aromatic bitters, and bright orange zest.",
     "imagePath": "/images/bottles/mr-jerry-old-fashioned.png"
-  },
-  {
-    "id": "tinto-cashew-feni",
-    "name": "Tinto Heritage Cashew Feni",
-    "brand": "Tinto",
-    "type": "Other",
-    "origin": "India",
-    "abv": 42.8,
-    "volume": 50,
-    "description": "Traditional artisan Goan spirit distilled from fermented cashew apple juice. Robust tropical fruit aroma gives way to a surprisingly creamy palate of toasted cashews, gentle spice, and rustic earthiness.",
-    "imagePath": "/images/bottles/tinto-cashew-feni.png"
   }
 ]
