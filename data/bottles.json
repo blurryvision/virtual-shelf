@@ -1,71 +1,5 @@
 [
   {
-    "id": "sangam-world-malt",
-    "name": "Sangam World Malt Whisky",
-    "brand": "Rampur Distillery",
-    "type": "Whisky",
-    "origin": "India",
-    "abv": 43,
-    "volume": 200,
-    "description": "A confluence of Eastern and Western malts crafted by Rampur Distillery. Opens with tropical lychee, orchard fruit, and heather honey, layered with warm cinnamon, vanilla, and a whisper of coastal peat smoke.",
-    "imagePath": "/images/bottles/sangam-world-malt.png"
-  },
-  {
-    "id": "el-goonda-strawberry",
-    "name": "El Goonda Strawberry",
-    "brand": "El Goonda",
-    "type": "Liqueur",
-    "origin": "India",
-    "abv": 30,
-    "volume": 200,
-    "description": "An Indian 100% agave spirit infused with sun-ripened strawberries. Combines juicy berry sweetness and bright citrus with gentle toasted oak, caramel, and a clean agave kick.",
-    "imagePath": "/images/bottles/el-goonda-strawberry.png"
-  },
-  {
-    "id": "absolut-citron",
-    "name": "Absolut Citron",
-    "brand": "Absolut",
-    "type": "Vodka",
-    "origin": "Sweden",
-    "abv": 40,
-    "volume": 200,
-    "description": "Crafted in Åhus, Sweden from winter wheat and natural citrus flavorings with no added sugar. Fresh, zesty lemon peel balanced by a subtle hint of lime and a crisp, smooth finish.",
-    "imagePath": "/images/bottles/absolut-citron.webp"
-  },
-  {
-    "id": "patron-silver",
-    "name": "Patrón Silver",
-    "brand": "Patrón",
-    "type": "Tequila",
-    "origin": "Mexico",
-    "abv": 40,
-    "volume": 50,
-    "description": "Handcrafted in Jalisco from 100% Weber Blue Agave. Crystal clear and unaged, delivering sweet cooked agave, bright citrus, and orchard fruit aromas with a light, peppery finish.",
-    "imagePath": "/images/bottles/patron-silver.webp"
-  },
-  {
-    "id": "smoke-lab-classic",
-    "name": "Smoke Lab Classic",
-    "brand": "Smoke Lab",
-    "type": "Vodka",
-    "origin": "India",
-    "abv": 40,
-    "volume": 50,
-    "description": "India's homegrown luxury vodka distilled five times from locally sourced Basmati rice and pure Himalayan spring water. Clean and silky with subtle nutty aromas and crisp citrus undertones.",
-    "imagePath": "/images/bottles/smoke-lab-classic.webp"
-  },
-  {
-    "id": "indri-trini",
-    "name": "Indri Trini Single Malt",
-    "brand": "Piccadily Distillers",
-    "type": "Whisky",
-    "origin": "India",
-    "abv": 46,
-    "volume": 50,
-    "description": "Non-chill filtered Indian single malt matured across ex-bourbon, ex-French wine, and PX sherry casks. Rich caramelized pineapple, mango, vanilla toffee, dried raisins, and gentle oak spice.",
-    "imagePath": "/images/bottles/indri-trini.webp"
-  },
-  {
     "id": "ballantines-finest",
     "name": "Ballantine's Finest",
     "brand": "Ballantine's",
@@ -75,116 +9,6 @@
     "volume": 50,
     "description": "A classic blended Scotch whisky marrying over 40 malts and grains. Soft heather honey, milk chocolate, red apple, and creamy vanilla lead into a rounded, floral finish.",
     "imagePath": "/images/bottles/ballantines-finest.webp"
-  },
-  {
-    "id": "royal-ranthambore",
-    "name": "Royal Ranthambore Heritage",
-    "brand": "Radico Khaitan",
-    "type": "Whisky",
-    "origin": "India",
-    "abv": 42.8,
-    "volume": 50,
-    "description": "A bespoke blend of aged Scottish malts and oak-infused Indian grain spirits. Rich orchard fruit, toasted almonds, caramel, and plum cake balanced by a subtle whisper of peaty spice.",
-    "imagePath": "/images/bottles/royal-ranthambore.png"
-  },
-  {
-    "id": "tinto-cashew-feni",
-    "name": "Tinto Heritage Cashew Feni",
-    "brand": "Tinto",
-    "type": "Other",
-    "origin": "India",
-    "abv": 42.8,
-    "volume": 50,
-    "description": "Traditional artisan Goan spirit distilled from fermented cashew apple juice. Robust tropical fruit aroma gives way to a surprisingly creamy palate of toasted cashews, gentle spice, and rustic earthiness.",
-    "imagePath": "/images/bottles/tinto-cashew-feni.png"
-  },
-  {
-    "id": "dewars-white-label",
-    "name": "Dewar's White Label",
-    "brand": "Dewar's",
-    "type": "Whisky",
-    "origin": "Scotland",
-    "abv": 40,
-    "volume": 50,
-    "description": "Created in 1899 and double-aged for smoothness. Fragrant heather, honey, and poached pear meet malty sweetness, vanilla fudge, and a faint wisp of smoke on a clean, dry finish.",
-    "imagePath": "/images/bottles/dewars-white-label.webp"
-  },
-  {
-    "id": "jaisalmer-gin",
-    "name": "Jaisalmer Indian Craft Gin",
-    "brand": "Radico Khaitan",
-    "type": "Gin",
-    "origin": "India",
-    "abv": 43,
-    "volume": 50,
-    "description": "Triple-distilled craft gin infused with 11 botanicals, including Darjeeling green tea, lemongrass, Nagpur orange peel, vetiver, and cubeb pepper alongside crisp piney juniper.",
-    "imagePath": "/images/bottles/jaisalmer-gin.jpg"
-  },
-  {
-    "id": "jack-daniels-tennessee",
-    "name": "Jack Daniel's Tennessee Whiskey",
-    "brand": "Jack Daniel's",
-    "type": "Whisky",
-    "origin": "United States",
-    "abv": 40,
-    "volume": 50,
-    "description": "Charcoal-mellowed drop by drop through ten feet of sugar maple charcoal and matured in handcrafted oak barrels. Classic caramel, toasted oak, banana bread, and warm vanilla spice.",
-    "imagePath": "/images/bottles/jack-daniels-old-no-7.webp"
-  },
-  {
-    "id": "campari",
-    "name": "Campari Bitter",
-    "brand": "Campari",
-    "type": "Liqueur",
-    "origin": "Italy",
-    "abv": 24,
-    "volume": 50,
-    "description": "Iconic Milanese aperitivo crafted from an infusion of bitter herbs, aromatic plants, and fruit. Vibrant ruby red with bold bitter orange peel, clove, cherry, and herbal complexity.",
-    "imagePath": "/images/bottles/campari.webp"
-  },
-  {
-    "id": "desmondji-agave-51",
-    "name": "DesmondJi Agave 51",
-    "brand": "DesmondJi",
-    "type": "Other",
-    "origin": "India",
-    "abv": 40,
-    "volume": 50,
-    "description": "Crafted in India using Agave americana from the Deccan Plateau blended with raw cane spirit. Fresh roasted agave, bright lime zest, herbal notes, and a crisp white-pepper finish.",
-    "imagePath": "/images/bottles/desmondji-agave-51.png"
-  },
-  {
-    "id": "quaffine-coffee-liqueur",
-    "name": "Quaffine Cold Brew Coffee Liqueur",
-    "brand": "Quaffine",
-    "type": "Liqueur",
-    "origin": "India",
-    "abv": 25,
-    "volume": 50,
-    "description": "India's first cold-brew coffee liqueur made with 100% single-origin Chikmagalur Arabica beans. Smooth, dark-roast espresso richness layered with dark chocolate, fudge, caramel, and vanilla.",
-    "imagePath": "/images/bottles/quaffine-coffee-liqueur.webp"
-  },
-  {
-    "id": "samsara-enchanted-jamun",
-    "name": "Samsara Enchanted Jamun & Pink Salt",
-    "brand": "Samsara",
-    "type": "Gin",
-    "origin": "India",
-    "abv": 42.8,
-    "volume": 50,
-    "description": "From Samsara's Secret Orchard seasonal series. Juniper and botanicals meet tangy, juicy Indian black plum (jamun) balanced by a subtle, savory lift of Himalayan pink salt.",
-    "imagePath": "/images/bottles/samsara-enchanted-jamun.png"
-  },
-  {
-    "id": "cointreau",
-    "name": "Cointreau Orange Liqueur",
-    "brand": "Cointreau",
-    "type": "Liqueur",
-    "origin": "France",
-    "abv": 40,
-    "volume": 50,
-    "description": "Distilled in Angers from a precise blend of sweet and bitter orange peels. Crystal clear and intensely aromatic with zesty essential citrus oils, bright floral sweetness, and a clean finish.",
-    "imagePath": "/images/bottles/cointreau.webp"
   },
   {
     "id": "chivas-regal-12",
@@ -198,37 +22,48 @@
     "imagePath": "/images/bottles/chivas-regal-12.jpg"
   },
   {
-    "id": "jagermeister",
-    "name": "Jägermeister",
-    "brand": "Mast-Jägermeister",
-    "type": "Liqueur",
-    "origin": "Germany",
-    "abv": 35,
-    "volume": 50,
-    "description": "German herbal liqueur cold-macerated from 56 herbs, blossoms, roots, and fruits and matured in oak. Deep bittersweet complexity featuring star anise, ginger, citrus peel, and warm spice.",
-    "imagePath": "/images/bottles/jagermeister.webp"
-  },
-  {
-    "id": "cabo-coconut-liqueur",
-    "name": "Cabo Coconut Liqueur",
-    "brand": "Cabo",
-    "type": "Liqueur",
-    "origin": "India",
-    "abv": 37.5,
-    "volume": 50,
-    "description": "A beloved Goan spirit combining crisp white rum with natural coconut liqueur. Fragrant fresh coconut, toasted caramel, and creamy vanilla deliver a smooth, tropical finish.",
-    "imagePath": "/images/bottles/cabo-coconut-liqueur.jpg"
-  },
-  {
-    "id": "udaipur-gin",
-    "name": "Udaipur Indian Dry Gin",
-    "brand": "Stockholm Distillers",
-    "type": "Gin",
+    "id": "de-paul-double-malt",
+    "name": "De Paul Double Malt Reserve",
+    "brand": "Springfields Distilleries",
+    "type": "Whisky",
     "origin": "India",
     "abv": 42.8,
+    "volume": 750,
+    "description": "Oak-aged Goan double malt reserve whisky crafted by Springfields Distilleries. Approachable malty sweetness layered with toasted oak, light honey, vanilla, and gentle warming spice.",
+    "imagePath": "/images/whisky.png"
+  },
+  {
+    "id": "dewars-white-label",
+    "name": "Dewar's White Label",
+    "brand": "Dewar's",
+    "type": "Whisky",
+    "origin": "Scotland",
+    "abv": 40,
     "volume": 50,
-    "description": "Small-batch craft gin distilled in Goa with Indian botanicals inspired by the City of Lakes. Earthy juniper and bright citrus peel unfold into coriander seed and crisp dry spices.",
-    "imagePath": "/images/bottles/udaipur-gin.png"
+    "description": "Created in 1899 and double-aged for smoothness. Fragrant heather, honey, and poached pear meet malty sweetness, vanilla fudge, and a faint wisp of smoke on a clean, dry finish.",
+    "imagePath": "/images/bottles/dewars-white-label.webp"
+  },
+  {
+    "id": "indri-trini",
+    "name": "Indri Trini Single Malt",
+    "brand": "Piccadily Distillers",
+    "type": "Whisky",
+    "origin": "India",
+    "abv": 46,
+    "volume": 50,
+    "description": "Non-chill filtered Indian single malt matured across ex-bourbon, ex-French wine, and PX sherry casks. Rich caramelized pineapple, mango, vanilla toffee, dried raisins, and gentle oak spice.",
+    "imagePath": "/images/bottles/indri-trini.webp"
+  },
+  {
+    "id": "jack-daniels-tennessee",
+    "name": "Jack Daniel's Tennessee Whiskey",
+    "brand": "Jack Daniel's",
+    "type": "Whisky",
+    "origin": "United States",
+    "abv": 40,
+    "volume": 50,
+    "description": "Charcoal-mellowed drop by drop through ten feet of sugar maple charcoal and matured in handcrafted oak barrels. Classic caramel, toasted oak, banana bread, and warm vanilla spice.",
+    "imagePath": "/images/bottles/jack-daniels-old-no-7.webp"
   },
   {
     "id": "johnnie-walker-red-label",
@@ -242,26 +77,15 @@
     "imagePath": "/images/bottles/johnnie-walker-red-label.jpg"
   },
   {
-    "id": "mr-jerry-old-fashioned",
-    "name": "Mr. Jerry's Ol' Fashioned",
-    "brand": "Mr. Jerry's",
-    "type": "Other",
-    "origin": "India",
-    "abv": 25.2,
+    "id": "monkey-shoulder",
+    "name": "Monkey Shoulder",
+    "brand": "William Grant & Sons",
+    "type": "Whisky",
+    "origin": "Scotland",
+    "abv": 40,
     "volume": 50,
-    "description": "Ready-to-serve crafted cocktail built on smoky blended Scotch whisky instead of bourbon. Rich whisky depth balanced with natural honey, aromatic bitters, and bright orange zest.",
-    "imagePath": "/images/bottles/mr-jerry-old-fashioned.png"
-  },
-  {
-    "id": "choya-golden-ume-fruit",
-    "name": "The CHOYA Golden Ume Fruit",
-    "brand": "Choya",
-    "type": "Liqueur",
-    "origin": "Japan",
-    "abv": 15,
-    "volume": 50,
-    "description": "Authentic Japanese umeshu steeped with whole Wakayama Nanko-ume fruit inside the bottle. Luscious honeyed stone fruit and floral plum aromas meet crisp, refreshing tartness and subtle almond.",
-    "imagePath": "/images/bottles/choya-golden-ume-fruit.webp"
+    "description": "Batch 27 blended malt Scotch marrying three Speyside single malts. Zesty orange, mellow vanilla, honey, and spiced oak create a rich, velvety dram built for sipping or mixing.",
+    "imagePath": "/images/bottles/monkey-shoulder.jpg"
   },
   {
     "id": "paul-john-brilliance",
@@ -275,48 +99,37 @@
     "imagePath": "/images/bottles/paul-john-brilliance.jpg"
   },
   {
-    "id": "monkey-shoulder",
-    "name": "Monkey Shoulder",
-    "brand": "William Grant & Sons",
+    "id": "royal-ranthambore",
+    "name": "Royal Ranthambore Heritage",
+    "brand": "Radico Khaitan",
     "type": "Whisky",
-    "origin": "Scotland",
-    "abv": 40,
-    "volume": 50,
-    "description": "Batch 27 blended malt Scotch marrying three Speyside single malts. Zesty orange, mellow vanilla, honey, and spiced oak create a rich, velvety dram built for sipping or mixing.",
-    "imagePath": "/images/bottles/monkey-shoulder.jpg"
-  },
-  {
-    "id": "ti-connie-peachy-liqueur",
-    "name": "Ti Connie Peachy Liqueur",
-    "brand": "Ti Connie",
-    "type": "Liqueur",
-    "origin": "India",
-    "abv": 20,
-    "volume": 50,
-    "description": "Crafted in Goa, this bright, approachable fruit liqueur is infused with the juicy essence of ripe peaches for a sweet, velvety palate ideal chilled or in summery cocktails.",
-    "imagePath": "/images/bottles/ti-connie-peachy-liqueur.png"
-  },
-  {
-    "id": "terai-lychee",
-    "name": "Terai Litchis & Mulberries",
-    "brand": "Terai India Craft Gin",
-    "type": "Gin",
     "origin": "India",
     "abv": 42.8,
-    "volume": 750,
-    "description": "Expression 01 of The Bagh Explorations series, copper pot-distilled via the one-shot London Dry method. Juicy litchis and mulberries meet rose, lavender, fresh tulsi, almond, and piney juniper.",
-    "imagePath": "/images/bottles/terai-lychee.png"
+    "volume": 50,
+    "description": "A bespoke blend of aged Scottish malts and oak-infused Indian grain spirits. Rich orchard fruit, toasted almonds, caramel, and plum cake balanced by a subtle whisper of peaty spice.",
+    "imagePath": "/images/bottles/royal-ranthambore.png"
   },
   {
-    "id": "volcan-blanco",
-    "name": "Volcán de mi Tierra Blanco",
-    "brand": "Volcán de mi Tierra",
-    "type": "Tequila",
-    "origin": "Mexico",
-    "abv": 40,
-    "volume": 750,
-    "description": "Unaged tequila blending 100% Blue Weber agave from Jalisco's Lowlands and Highlands. Cooked agave, bright grapefruit and lime zest, cool mint, and a crisp white-pepper finish.",
-    "imagePath": "/images/bottles/volcan-blanco.png"
+    "id": "sangam-world-malt",
+    "name": "Sangam World Malt Whisky",
+    "brand": "Rampur Distillery",
+    "type": "Whisky",
+    "origin": "India",
+    "abv": 43,
+    "volume": 200,
+    "description": "A confluence of Eastern and Western malts crafted by Rampur Distillery. Opens with tropical lychee, orchard fruit, and heather honey, layered with warm cinnamon, vanilla, and a whisper of coastal peat smoke.",
+    "imagePath": "/images/bottles/sangam-world-malt.png"
+  },
+  {
+    "id": "jaisalmer-gin",
+    "name": "Jaisalmer Indian Craft Gin",
+    "brand": "Radico Khaitan",
+    "type": "Gin",
+    "origin": "India",
+    "abv": 43,
+    "volume": 50,
+    "description": "Triple-distilled craft gin infused with 11 botanicals, including Darjeeling green tea, lemongrass, Nagpur orange peel, vetiver, and cubeb pepper alongside crisp piney juniper.",
+    "imagePath": "/images/bottles/jaisalmer-gin.jpg"
   },
   {
     "id": "nisaki-gin",
@@ -330,15 +143,48 @@
     "imagePath": "/images/bottles/nisaki-gin.png"
   },
   {
-    "id": "de-paul-double-malt",
-    "name": "De Paul Double Malt Reserve",
-    "brand": "Springfields Distilleries",
-    "type": "Whisky",
+    "id": "samsara-enchanted-jamun",
+    "name": "Samsara Enchanted Jamun & Pink Salt",
+    "brand": "Samsara",
+    "type": "Gin",
+    "origin": "India",
+    "abv": 42.8,
+    "volume": 50,
+    "description": "From Samsara's Secret Orchard seasonal series. Juniper and botanicals meet tangy, juicy Indian black plum (jamun) balanced by a subtle, savory lift of Himalayan pink salt.",
+    "imagePath": "/images/bottles/samsara-enchanted-jamun.png"
+  },
+  {
+    "id": "terai-lychee",
+    "name": "Terai Litchis & Mulberries",
+    "brand": "Terai India Craft Gin",
+    "type": "Gin",
     "origin": "India",
     "abv": 42.8,
     "volume": 750,
-    "description": "Oak-aged Goan double malt reserve whisky crafted by Springfields Distilleries. Approachable malty sweetness layered with toasted oak, light honey, vanilla, and gentle warming spice.",
-    "imagePath": "/images/whisky.png"
+    "description": "Expression 01 of The Bagh Explorations series, copper pot-distilled via the one-shot London Dry method. Juicy litchis and mulberries meet rose, lavender, fresh tulsi, almond, and piney juniper.",
+    "imagePath": "/images/bottles/terai-lychee.png"
+  },
+  {
+    "id": "udaipur-gin",
+    "name": "Udaipur Indian Dry Gin",
+    "brand": "Stockholm Distillers",
+    "type": "Gin",
+    "origin": "India",
+    "abv": 42.8,
+    "volume": 50,
+    "description": "Small-batch craft gin distilled in Goa with Indian botanicals inspired by the City of Lakes. Earthy juniper and bright citrus peel unfold into coriander seed and crisp dry spices.",
+    "imagePath": "/images/bottles/udaipur-gin.png"
+  },
+  {
+    "id": "absolut-citron",
+    "name": "Absolut Citron",
+    "brand": "Absolut",
+    "type": "Vodka",
+    "origin": "Sweden",
+    "abv": 40,
+    "volume": 200,
+    "description": "Crafted in Åhus, Sweden from winter wheat and natural citrus flavorings with no added sugar. Fresh, zesty lemon peel balanced by a subtle hint of lime and a crisp, smooth finish.",
+    "imagePath": "/images/bottles/absolut-citron.webp"
   },
   {
     "id": "smoke-lab-aniseed",
@@ -350,5 +196,159 @@
     "volume": 750,
     "description": "Five-times distilled Indian vodka crafted from Basmati rice and Himalayan spring water, infused with traditional saunf. Smooth, velvety palate bursting with fresh fennel, sweet licorice, and subtle cardamom.",
     "imagePath": "/images/bottles/smoke-lab-aniseed.jpg"
+  },
+  {
+    "id": "smoke-lab-classic",
+    "name": "Smoke Lab Classic",
+    "brand": "Smoke Lab",
+    "type": "Vodka",
+    "origin": "India",
+    "abv": 40,
+    "volume": 50,
+    "description": "India's homegrown luxury vodka distilled five times from locally sourced Basmati rice and pure Himalayan spring water. Clean and silky with subtle nutty aromas and crisp citrus undertones.",
+    "imagePath": "/images/bottles/smoke-lab-classic.webp"
+  },
+  {
+    "id": "patron-silver",
+    "name": "Patrón Silver",
+    "brand": "Patrón",
+    "type": "Tequila",
+    "origin": "Mexico",
+    "abv": 40,
+    "volume": 50,
+    "description": "Handcrafted in Jalisco from 100% Weber Blue Agave. Crystal clear and unaged, delivering sweet cooked agave, bright citrus, and orchard fruit aromas with a light, peppery finish.",
+    "imagePath": "/images/bottles/patron-silver.webp"
+  },
+  {
+    "id": "volcan-blanco",
+    "name": "Volcán de mi Tierra Blanco",
+    "brand": "Volcán de mi Tierra",
+    "type": "Tequila",
+    "origin": "Mexico",
+    "abv": 40,
+    "volume": 750,
+    "description": "Unaged tequila blending 100% Blue Weber agave from Jalisco's Lowlands and Highlands. Cooked agave, bright grapefruit and lime zest, cool mint, and a crisp white-pepper finish.",
+    "imagePath": "/images/bottles/volcan-blanco.png"
+  },
+  {
+    "id": "cabo-coconut-liqueur",
+    "name": "Cabo Coconut Liqueur",
+    "brand": "Cabo",
+    "type": "Liqueur",
+    "origin": "India",
+    "abv": 37.5,
+    "volume": 50,
+    "description": "A beloved Goan spirit combining crisp white rum with natural coconut liqueur. Fragrant fresh coconut, toasted caramel, and creamy vanilla deliver a smooth, tropical finish.",
+    "imagePath": "/images/bottles/cabo-coconut-liqueur.jpg"
+  },
+  {
+    "id": "campari",
+    "name": "Campari Bitter",
+    "brand": "Campari",
+    "type": "Liqueur",
+    "origin": "Italy",
+    "abv": 24,
+    "volume": 50,
+    "description": "Iconic Milanese aperitivo crafted from an infusion of bitter herbs, aromatic plants, and fruit. Vibrant ruby red with bold bitter orange peel, clove, cherry, and herbal complexity.",
+    "imagePath": "/images/bottles/campari.webp"
+  },
+  {
+    "id": "cointreau",
+    "name": "Cointreau Orange Liqueur",
+    "brand": "Cointreau",
+    "type": "Liqueur",
+    "origin": "France",
+    "abv": 40,
+    "volume": 50,
+    "description": "Distilled in Angers from a precise blend of sweet and bitter orange peels. Crystal clear and intensely aromatic with zesty essential citrus oils, bright floral sweetness, and a clean finish.",
+    "imagePath": "/images/bottles/cointreau.webp"
+  },
+  {
+    "id": "el-goonda-strawberry",
+    "name": "El Goonda Strawberry",
+    "brand": "El Goonda",
+    "type": "Liqueur",
+    "origin": "India",
+    "abv": 30,
+    "volume": 200,
+    "description": "An Indian 100% agave spirit infused with sun-ripened strawberries. Combines juicy berry sweetness and bright citrus with gentle toasted oak, caramel, and a clean agave kick.",
+    "imagePath": "/images/bottles/el-goonda-strawberry.png"
+  },
+  {
+    "id": "jagermeister",
+    "name": "Jägermeister",
+    "brand": "Mast-Jägermeister",
+    "type": "Liqueur",
+    "origin": "Germany",
+    "abv": 35,
+    "volume": 50,
+    "description": "German herbal liqueur cold-macerated from 56 herbs, blossoms, roots, and fruits and matured in oak. Deep bittersweet complexity featuring star anise, ginger, citrus peel, and warm spice.",
+    "imagePath": "/images/bottles/jagermeister.webp"
+  },
+  {
+    "id": "quaffine-coffee-liqueur",
+    "name": "Quaffine Cold Brew Coffee Liqueur",
+    "brand": "Quaffine",
+    "type": "Liqueur",
+    "origin": "India",
+    "abv": 25,
+    "volume": 50,
+    "description": "India's first cold-brew coffee liqueur made with 100% single-origin Chikmagalur Arabica beans. Smooth, dark-roast espresso richness layered with dark chocolate, fudge, caramel, and vanilla.",
+    "imagePath": "/images/bottles/quaffine-coffee-liqueur.webp"
+  },
+  {
+    "id": "choya-golden-ume-fruit",
+    "name": "The CHOYA Golden Ume Fruit",
+    "brand": "Choya",
+    "type": "Liqueur",
+    "origin": "Japan",
+    "abv": 15,
+    "volume": 50,
+    "description": "Authentic Japanese umeshu steeped with whole Wakayama Nanko-ume fruit inside the bottle. Luscious honeyed stone fruit and floral plum aromas meet crisp, refreshing tartness and subtle almond.",
+    "imagePath": "/images/bottles/choya-golden-ume-fruit.webp"
+  },
+  {
+    "id": "ti-connie-peachy-liqueur",
+    "name": "Ti Connie Peachy Liqueur",
+    "brand": "Ti Connie",
+    "type": "Liqueur",
+    "origin": "India",
+    "abv": 20,
+    "volume": 50,
+    "description": "Crafted in Goa, this bright, approachable fruit liqueur is infused with the juicy essence of ripe peaches for a sweet, velvety palate ideal chilled or in summery cocktails.",
+    "imagePath": "/images/bottles/ti-connie-peachy-liqueur.png"
+  },
+  {
+    "id": "desmondji-agave-51",
+    "name": "DesmondJi Agave 51",
+    "brand": "DesmondJi",
+    "type": "Other",
+    "origin": "India",
+    "abv": 40,
+    "volume": 50,
+    "description": "Crafted in India using Agave americana from the Deccan Plateau blended with raw cane spirit. Fresh roasted agave, bright lime zest, herbal notes, and a crisp white-pepper finish.",
+    "imagePath": "/images/bottles/desmondji-agave-51.png"
+  },
+  {
+    "id": "mr-jerry-old-fashioned",
+    "name": "Mr. Jerry's Ol' Fashioned",
+    "brand": "Mr. Jerry's",
+    "type": "Other",
+    "origin": "India",
+    "abv": 25.2,
+    "volume": 50,
+    "description": "Ready-to-serve crafted cocktail built on smoky blended Scotch whisky instead of bourbon. Rich whisky depth balanced with natural honey, aromatic bitters, and bright orange zest.",
+    "imagePath": "/images/bottles/mr-jerry-old-fashioned.png"
+  },
+  {
+    "id": "tinto-cashew-feni",
+    "name": "Tinto Heritage Cashew Feni",
+    "brand": "Tinto",
+    "type": "Other",
+    "origin": "India",
+    "abv": 42.8,
+    "volume": 50,
+    "description": "Traditional artisan Goan spirit distilled from fermented cashew apple juice. Robust tropical fruit aroma gives way to a surprisingly creamy palate of toasted cashews, gentle spice, and rustic earthiness.",
+    "imagePath": "/images/bottles/tinto-cashew-feni.png"
   }
 ]
