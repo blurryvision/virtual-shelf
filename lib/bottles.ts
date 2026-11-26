@@ -66,6 +66,8 @@ export const ORIGIN_FLAGS: Record<string, string> = {
   'Russia':         '🇷🇺',
   'Japan':          '🇯🇵',
   'Germany':        '🇩🇪',
+  'India':          '🇮🇳',
+  'Sweden':         '🇸🇪',
 };
 
 export function getFlag(origin: string): string {
